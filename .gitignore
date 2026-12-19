@@ -1,0 +1,48 @@
+# Ignore build output directory
+/build
+/export
+
+# Ignore object files and dependent files
+.o
+.d
+
+#Ignore logs folder and log files
+/logs
+.log
+
+#Ignore lock files
+.lock
+
+.bin
+.pdi
+.peers.ini
+.repo.yaml
+.vitisWorkspace.json
+
+
+# Workspace
+/.rigel_lopper/
+/.wsdata/
+/logs/
+
+# Vivado generated directories
+/popcnt_project.cache/
+/popcnt_project.gen/
+/popcnt_project.hw/
+/popcnt_project.ip_user_files/
+/popcnt_project.runs/
+/popcnt_project.sim/
+
+# Temporary files
+.Xil/
+.lock
+*.log
+*.jou
+*.str
+*.tmp
+*.bak
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
