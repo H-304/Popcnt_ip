@@ -1,48 +1,66 @@
-# Ignore build output directory
-/build
-/export
-
-# Ignore object files and dependent files
-.o
-.d
-
-#Ignore logs folder and log files
-/logs
-.log
-
-#Ignore lock files
-.lock
-
-.bin
-.pdi
+# ==========================================
+# Vitis / C / CMake / IDE
+# ==========================================
+build/
+export/
+_ide/
+.theia/
+.wsdata/
+.rigel_lopper/
+logs/
+.cache/
+.clangd/
+.compile_commands/
+compile_commands.json
+*.o
+*.d
+*.a
+*.elf
+*.elf.size
 .peers.ini
 .repo.yaml
 .vitisWorkspace.json
-
-
-# Workspace
-/.rigel_lopper/
-/.wsdata/
-/logs/
-
-# Vivado generated directories
-/popcnt_project.cache/
-/popcnt_project.gen/
-/popcnt_project.hw/
-/popcnt_project.ip_user_files/
-/popcnt_project.runs/
-/popcnt_project.sim/
-
-# Temporary files
-.Xil/
 .lock
+
+# Vitis generated platform folders
+platform_1/
+popcnt_ip/
+
+# ==========================================
+# Vivado generated directories & outputs
+# ==========================================
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.tmp/
+.Xil/
+*.bit
+*.bin
+*.pdi
+*.mmi
+*.ltx
+*.dcp
+*.xsa
+
+# ==========================================
+# Logs & Temporary files
+# ==========================================
 *.log
 *.jou
 *.str
 *.tmp
 *.bak
 *.swp
+*.pb
+*.rpt
+*.vds
+*.vdi
 
+# ==========================================
 # OS files
+# ==========================================
 .DS_Store
 Thumbs.db
