@@ -61,6 +61,3 @@ Cả testbench Verilog (`Testbench/tb_popcnt_ip.v`) và chương trình C trên 
 
 ---
 
-## Hướng dẫn sử dụng nhanh
-1. **Mô phỏng RTL:** Thêm `RTL/popcnt_ip.v`, `RTL/popcnt_ip_slave_lite_v1_0_S_AXI.v` và `Testbench/tb_popcnt_ip.v` vào Vivado Simulator (hoặc công cụ mô phỏng Verilog) và chạy Behavioral Simulation.
-2. **Chạy trên FPGA (Vitis):** Tạo project phần cứng Vivado tích hợp `popcnt_ip` tại địa chỉ `0x44A00000`, xuất `.xsa` sang Vitis, tạo Empty Application và thêm `popcntt/src/pop_cntt.c` để build và quan sát kết quả qua UART.
